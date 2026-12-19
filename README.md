@@ -41,7 +41,7 @@ ORCID: https://orcid.org/0000-0002-7434-467X
 
 ### Video Tutorial
 Watch the following video to learn how to use QE Band Structure Viewer:
-
+[How_to_Run](https://github.com/user-attachments/assets/edf901b9-ab9c-4924-96ca-34b181989e49)
 
 
 
