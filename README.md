@@ -1,6 +1,8 @@
 # Quantum-ESPRESSO-Convergence-Test-Engine
 An automated tool for performing and analyzing convergence tests in Quantum ESPRESSO, including cutoff energies, k-point meshes, smearing, mixing parameters, and SCF convergence thresholds. Supports serial and MPI execution.
 
+[![](.svg)]()
+
 **Version:** 1.0.0  
 **Developer:** Ashkan Shekaari  
 **ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
