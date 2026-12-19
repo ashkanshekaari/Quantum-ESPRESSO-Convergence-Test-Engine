@@ -1,0 +1,35 @@
+&CONTROL
+    calculation = 'scf'
+    prefix = 'graphene'
+    outdir = './'
+    pseudo_dir = './'
+    verbosity = 'high'
+/
+
+&SYSTEM
+    ibrav = 4
+    a = 2.46
+    c = 2.0
+    nat = 2
+    ntyp = 1
+    ecutwfc = 30
+    ecutrho = 160
+    occupations = 'smearing'
+    smearing = 'mv'
+    degauss = 0.01
+/
+
+&ELECTRONS
+    conv_thr = 1.0d-10
+    mixing_beta = 0.7
+/
+
+ATOMIC_SPECIES
+C  12.011  C.pbe-n-rrkjus_psl.0.1.UPF
+
+ATOMIC_POSITIONS crystal
+C  0.000000  0.000000  0.000000
+C  0.333333  0.666667  0.000000
+
+K_POINTS automatic
+20 20 1 0 0 0
