@@ -7,6 +7,7 @@ An automated graphical tool for performing and analyzing convergence tests in Qu
 **Developer:** Ashkan Shekaari  
 **ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
 **License:** CC BY-ND 4.0
+**Previous Version** 1.0.0 (deleted)
 
 ### Overview
 Quantum ESPRESSO Convergence Test Engine automates systematic convergence tests essential for reliable electronic-structure calculations. It allows users to evaluate the effects of computational parameters on total energy and SCF convergence, helping identify optimal settings for accurate and reproducible simulations. Supports multiple test configurations and both serial and MPI execution.
