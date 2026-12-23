@@ -1,9 +1,9 @@
-# Quantum-ESPRESSO-Convergence-Test-Engine
+# Quantum ESPRESSO Convergence Test Engine (v1.1.0)
 An automated graphical tool for performing and analyzing convergence tests in Quantum ESPRESSO, including cutoff energies, k-point meshes, smearing, mixing parameters, and SCF convergence thresholds. Supports serial and MPI execution.
 
 [![https://doi.org/10.5281/zenodo.25418008](https://doi.org/10.5281/zenodo.25418008.svg)](https://doi.org/10.5281/zenodo.25418008)
 
-**Version:** 1.0.0  
+**Version:** 1.1.0 
 **Developer:** Ashkan Shekaari  
 **ORCID:** [0000-0002-7434-467X](https://orcid.org/0000-0002-7434-467X)  
 **License:** CC BY-ND 4.0
@@ -29,11 +29,11 @@ The `example` directory contains a sample Quantum ESPRESSO SCF input file (`scf.
 Make the executable file runnable and launch the application:
 
 ```bash
-chmod +x QE_Convergence_Test_Engine
-./QE_Convergence_Test_Engine
+chmod +x QECTE.x
+./QECTE.x
 ```
 
-Alternatively, right-click the `QE_Convergence_Test_Engine` file and select **Execute** to launch the application.
+Alternatively, right-click the `QECTE.x` file and select **Execute** to launch the application.
 
 Then, browse your SCF input file and the QE pw.x executable, click **Run**, and **Confirm**.
 
@@ -42,21 +42,7 @@ Then, browse your SCF input file and the QE pw.x executable, click **Run**, and 
 ORCID: https://orcid.org/0000-0002-7434-467X
 
 ### Video Tutorial
-Watch the following video to learn how to use QE Band Structure Viewer:
+Watch the following video to learn how to use QECTE.x:
 
 [How_to_Run](https://github.com/user-attachments/assets/edf901b9-ab9c-4924-96ca-34b181989e49)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
