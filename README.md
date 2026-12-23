@@ -44,5 +44,5 @@ ORCID: https://orcid.org/0000-0002-7434-467X
 ### Video Tutorial
 Watch the following video to learn how to use QECTE.x:
 
-[How_to_Run](https://github.com/user-attachments/assets/edf901b9-ab9c-4924-96ca-34b181989e49)
+[How_to_Run](https://github.com/user-attachments/assets/320b8ade-2b99-41c4-99a9-bb295f21e46a)
 
